@@ -1,0 +1,26 @@
+.gridBackground {
+  position: absolute;
+  inset: 0;
+ /* background-image: url('./grid.svg');*/
+  background-position: center;
+  background-repeat: repeat;
+}
+
+.gridBackgroundWithMask {
+  position: absolute;
+  inset: 0;
+  /*background-image: url('./grid.svg');*/
+  background-position: center;
+  background-repeat: repeat;
+  mask-image: linear-gradient(180deg, white, rgba(255,255,255,0));
+  -webkit-mask-image: linear-gradient(180deg, white, rgba(255,255,255,0));
+}
+
+.gridBackgroundFaded {
+  position: absolute;
+  inset: 0;
+ /* background-image: url('./grid.svg');*/
+  background-position: center;
+  background-repeat: repeat;
+  opacity: 0.05;
+}

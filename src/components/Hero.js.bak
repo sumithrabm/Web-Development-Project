@@ -1,0 +1,166 @@
+import React from 'react';
+import { motion } from 'framer-motion';
+
+const Hero =               <div className="aspect-square max-w-md mx-auto relative group">
+                {/* Glowing background effect */}
+                <div className="absolute inset-0 bg-gradient-to-tr from-nude-200 to-accent/30 rounded-full filter blur-md
+                              group-hover:blur-lg transition-all duration-300" />
+                
+                {/* Image container with enhanced glass effect */}
+                <div className="relative w-full h-full rounded-full overflow-hidden 
+                              border-4 border-nude-200/50 dark:border-nude-700/50
+                              shadow-lg backdrop-blur-sm
+                              group-hover:border-accent/50 group-hover:scale-[1.02]
+                              transition-all duration-300">
+                  {/* Semi-transparent overlay */}
+                  <div className="absolute inset-0 bg-gradient-to-b from-transparent via-nude-200/10 to-accent/20
+                                group-hover:opacity-70 transition-opacity duration-300" />
+                  
+                  {/* Profile image */}
+                  <img
+                    src="/profile.jpg.jpeg"
+                    alt="Profile"
+                    className="w-full h-full object-cover object-center transform scale-110
+                             group-hover:scale-[1.15] transition-transform duration-300"
+                    style={{ 
+                      objectPosition: 'center center',
+                      filter: 'contrast(1.05) brightness(1.02)'
+                    }}
+                  />
+                </div>
+
+                {/* Enhanced decorative elements */}
+                <div className="absolute -top-4 -right-4 w-24 h-24 bg-accent/20 rounded-full filter blur-xl
+                              group-hover:w-32 group-hover:h-32 group-hover:bg-accent/30
+                              transition-all duration-300" />
+                <div className="absolute -bottom-4 -left-4 w-32 h-32 bg-nude-300/30 rounded-full filter blur-xl
+                              group-hover:w-40 group-hover:h-40 group-hover:bg-nude-300/40
+                              transition-all duration-300" />
+                
+                {/* Additional glow effects */}
+                <div className="absolute inset-0 rounded-full opacity-0 group-hover:opacity-100
+                              bg-gradient-to-tr from-accent/20 to-nude-200/20
+                              filter blur-2xl transition-opacity duration-300" />turn (
+    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
+      {/* Background Elements */}
+      <div className="absolute inset-0 -z-10">
+        <div className="absolute inset-0 bg-gradient-to-br from-nude-50 to-nude-200/30 dark:from-nude-900 dark:to-nude-800/30" />
+        <div className="absolute top-20 -left-32 w-96 h-96 bg-nude-300/30 dark:bg-nude-700/30 rounded-full filter blur-3xl" />
+        <div className="absolute bottom-20 -right-32 w-[30rem] h-[30rem] bg-accent/20 dark:bg-accent-dark/20 rounded-full filter blur-3xl" />
+      </div>
+
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center lg:text-left grid lg:grid-cols-2 gap-12 items-center">
+          {/* Text Content */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+            className="space-y-8"
+          >
+            <div className="space-y-4">
+              <motion.p
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.2 }}
+                className="text-accent font-medium tracking-wider"
+              >
+                WELCOME TO MY PORTFOLIO
+              </motion.p>
+              <motion.h1
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.4 }}
+                className="text-4xl sm:text-5xl lg:text-6xl font-display font-bold text-nude-800 dark:text-nude-100"
+              >
+                Creative Developer & <span className="text-accent">Designer</span>
+              </motion.h1>
+            </div>
+            <motion.p
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.6 }}
+              className="text-lg text-nude-700/90 dark:text-nude-300/90 max-w-xl mx-auto lg:mx-0"
+            >
+              I craft beautiful, functional websites and applications that leave a lasting impression. 
+              Let's bring your vision to life with modern technology and thoughtful design.
+            </motion.p>
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.8 }}
+              className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start"
+            >
+              <motion.button
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+                className="px-8 py-3.5 bg-nude-200/50 dark:bg-nude-800/50 backdrop-blur-sm
+                         text-nude-800 dark:text-nude-100 rounded-lg border border-nude-300 dark:border-nude-700
+                         hover:bg-nude-300/50 dark:hover:bg-nude-700/50 transition-all"
+              >
+                View Projects
+              </motion.button>
+              <motion.a
+                href="#contact"
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+                className="px-8 py-3.5 bg-accent/10 backdrop-blur-sm text-accent 
+                         rounded-lg border-2 border-accent/20 hover:bg-accent/20 transition-all cursor-pointer
+                         inline-flex items-center justify-center"
+              >
+                Contact Me
+              </motion.a>
+            </motion.div>
+          </motion.div>
+
+          {/* Hero Image/Illustration */}
+          <motion.div
+            initial={{ opacity: 0, scale: 0.8 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.8, delay: 0.6 }}
+            className="relative"
+          >
+            <div className="aspect-square max-w-md mx-auto relative">
+              <div className="absolute inset-0 bg-gradient-to-tr from-nude-200 to-accent/30 rounded-full filter blur-md" />
+              <div className="relative w-full h-full rounded-full overflow-hidden border-4 border-nude-200/50 dark:border-nude-700/50">
+                <img
+                  src="/profile.jpg.jpeg"
+                  alt="Profile"
+                  className="w-full h-full object-cover object-center transform scale-105"
+                  style={{ objectPosition: 'center center' }}
+                />
+              </div>
+              {/* Decorative elements */}
+              <div className="absolute -top-4 -right-4 w-24 h-24 bg-accent/20 rounded-full filter blur-xl" />
+              <div className="absolute -bottom-4 -left-4 w-32 h-32 bg-nude-300/30 rounded-full filter blur-xl" />
+            </div>
+          </motion.div>
+        </div>
+      </div>
+
+      {/* Scroll Indicator */}
+      <motion.div
+        initial={{ opacity: 0, y: 10 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.8, delay: 1 }}
+        className="absolute bottom-8 left-1/2 transform -translate-x-1/2"
+      >
+        <div className="w-6 h-10 border-2 border-nude-400/30 dark:border-nude-600/30 rounded-full flex justify-center">
+          <motion.div
+            animate={{
+              y: [0, 12, 0],
+            }}
+            transition={{
+              duration: 1.5,
+              repeat: Infinity,
+              repeatType: 'loop',
+            }}
+            className="w-2 h-2 bg-accent rounded-full mt-2"
+          />
+        </div>
+      </motion.div>
+    </section>
+  );
+};
+
+export default Hero;
